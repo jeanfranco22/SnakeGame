@@ -1,0 +1,32 @@
+#title {
+    margin-top: 75px;
+
+}
+#box{
+    display: flex;
+    background-color: blue;
+    width: 50%;
+    height: 500px;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    margin-top: 50px;
+    position: relative;
+    overflow: hidden;
+}
+
+.s-style {
+    width: 25px;
+    height: 25px;
+    background-color: yellow;
+    position: absolute;
+}
+
+.a-style{
+
+    width: 12px;
+    height: 12px;
+    background-color: brown;
+    position: absolute;
+
+}
